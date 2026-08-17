@@ -21,7 +21,7 @@ btnWhite.onclick = function(){
     btnWhite.classList.add("hide")
     content.style.color = "black";
 }
-if(innerWidth <= 768) {
+
    closeBtn.classList.remove("hide");
 closeBtn.onclick =function(){
     
@@ -35,4 +35,3 @@ openBtn.onclick = function(){
     openBtn.classList.add('hide');
 
 } 
-}
